@@ -62,7 +62,7 @@ export const SERVICES = [
     name: "Plastic Injection Moulding",
     blurb:
       "Moulded plastic components manufactured against approved specifications and agreed production requirements.",
-    image: "/photos/injection-connector.jpg",
+    image: "/photos/injection-connector.jpeg",
     alt: "Injection moulded black connector housing with gold-plated stamped brass terminal inserts",
   },
 ];
