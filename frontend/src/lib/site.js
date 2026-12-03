@@ -2,11 +2,11 @@ export const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 export const COMPANY = {
   /** Registered name — kept for legal contexts (copyright, privacy draft, email footer). */
-  name: "Yue Fung Metal Plastic Products Co. Ltd.",
+  name: "Yue Fung Precision Products Limited",
   /** Brand name used across the site UI. */
-  display: "Yue Fung Precision Product Co. Ltd.",
+  display: "Yue Fung Precision Products Limited",
   short: "YUE FUNG",
-  sub: "PRECISION PRODUCT CO. LTD.",
+  sub: "PRECISION PRODUCTS LIMITED",
   slogan: "Precision Engineering Aligned with Excellent Standards",
   established: "1984",
   establishedPlace: "Hong Kong",
