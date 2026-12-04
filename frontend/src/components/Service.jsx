@@ -50,6 +50,18 @@ export default function Service({ onInquire }) {
                   >
                     0{i + 1}
                   </span>
+                  {i === 1 && (
+  <div className="absolute right-3 top-3 w-28 overflow-hidden rounded-2xl bg-white opacity-0 shadow-lg transition-all duration-300 group-hover:opacity-100">
+    <img
+      src="/photos/product-review.jpg"
+      alt="Product Review"
+      className="h-20 w-full object-cover"
+    />
+    <span className="block py-1.5 text-center font-tech text-[9px] uppercase tracking-[0.1em] text-[color:var(--graphite)]">
+      Product Review
+    </span>
+  </div>
+)}
                 </div>
                 <div className="flex flex-1 flex-col p-7 md:p-8">
                   <h3 className="font-display text-xl font-normal tracking-tight text-[color:var(--graphite)]">
