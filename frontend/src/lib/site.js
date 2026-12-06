@@ -16,8 +16,8 @@ export const COMPANY = {
     "Kowloon, Hong Kong",
   ],
   address: [
-    "No. 178 Xin Cheng Industrial District",
-    "Tian Keng, Heng Lik Zhen",
+    "No. 178 Dong Huan Road, Xin Cheng Industrial District",
+    "Hengli Town",
     "Dongguan, China",
   ],
 };
